@@ -13,4 +13,5 @@ Se habló de los retoques llevados sobre los acuerdos del anterior Acta. Decisi�
 ## Acuerdos tomados
 
 * García García Marcos --> Juntar todas las partes de la documentación.
+* Preparativos para la siguiente fase del proyecto.
 
