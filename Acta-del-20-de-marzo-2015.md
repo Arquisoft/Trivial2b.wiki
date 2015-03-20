@@ -10,11 +10,11 @@ Se realizaron las comprobaciones del trabajo de esta semana del equipo. Se encon
 
 En la aplicación gráfica que los botones tengan otros botones a su alrededor de distinto color, no del mismo.
 
-Necesitamos manual de usuario
+Necesitamos manual de usuario.
 
-Necesitamos más vistas
+Necesitamos más vistas.
 
-Más pruebas en los tests
+Más pruebas en los tests.
 
 ## Acuerdos tomados
 
