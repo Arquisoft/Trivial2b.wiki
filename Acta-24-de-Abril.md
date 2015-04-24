@@ -1,4 +1,4 @@
-# Acta del 20 de febrero de 2015
+# Acta del 24 de Abril de 2015
 
 ## Asistentes
 
