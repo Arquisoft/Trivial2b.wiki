@@ -11,3 +11,5 @@
 * [Acta del 6 de marzo 2015](https://github.com/Arquisoft/Trivial2b/wiki/6-de-Marzo-de-2015)
 
 * [Acta del 17 de abril 2015](https://github.com/Arquisoft/Trivial2b/wiki/Acta-17-de-abril)
+
+* [Acta del 24 de abril 2015](https://github.com/Arquisoft/Trivial2b/wiki/Acta-24-de-Abril)
