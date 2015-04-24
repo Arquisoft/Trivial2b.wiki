@@ -2,7 +2,7 @@
 
 ## Asistentes
 
-todos
+Falta Carlos
 
 ## Autor: Borja Castañón Muñiz
 
