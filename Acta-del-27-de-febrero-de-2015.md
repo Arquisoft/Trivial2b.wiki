@@ -1,4 +1,4 @@
-# Acta del 27 de febrero de 2015
+# Acta del 27 de Febrero de 2015
 
 ## Asistentes
 
